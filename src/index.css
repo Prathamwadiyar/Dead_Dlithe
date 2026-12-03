@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Geist", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+:root {
+  --atlas-bg: #08090a;
+  --atlas-surface: #0f1012;
+  --atlas-surface-hover: #15171b;
+  --atlas-border: rgba(255, 255, 255, 0.08);
+  --atlas-border-strong: rgba(255, 255, 255, 0.16);
+  --atlas-text: #f4f4f5;
+  --atlas-text-muted: #a1a1aa;
+  --atlas-text-subtle: #71717a;
+  --atlas-accent: #3b82f6;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--atlas-bg);
+  color: var(--atlas-text);
+  font-family: var(--font-sans);
+}
+
+/* Subtle custom scrollbar for dashboard */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
